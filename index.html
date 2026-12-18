@@ -50,7 +50,6 @@
     <link rel="stylesheet" href="assets/vendor/bisdev/css/reveal.css" />
     <link rel="stylesheet" href="assets/vendor/bisdev/css/timeline.css" />
     <link rel="stylesheet" href="assets/vendor/bisdev/css/copy-rekening.css" />
-    <link rel="stylesheet" href="assets/vendor/bisdev/css/kirim-hadiah.css" />
     <link rel="stylesheet" href="assets/vendor/bisdev/css/musik.css" />
     <link rel="stylesheet" href="assets/vendor/bisdev/css/watermark.css" />
 
@@ -773,7 +772,7 @@
                 <div class="elementor-widget-container">
                   Putri Pertama dari
                   <span class="ayah-marker" data-idb-mempelai-side="wanita"
-                    >Bpk Achirudin</span
+                    >Bapak Achirudin</span
                   ><br />
                   &amp;
                   <span class="ibu-marker" data-idb-mempelai-side="wanita"
@@ -1792,113 +1791,47 @@
                 >
                   <div class="elementor-widget-container">
                     <div
-                      class="idb-copy-rek idb-copy-rek--auto elementor-invisible is-stack is-btn-right is-hide-bankname"
+                      class="idb-copy-rek idb-copy-rek--auto elementor-invisible"
                       id="idb-copy-rek-74c0c777-0"
                       data-settings='{"_animation":"zoomIn","_animation_delay":20}'
-                      data-copy="12345678"
-                      data-success="Tersalin."
+                      data-copy="1343329052"
+                      data-success="Nomor tersalin"
                       data-fail="Gagal menyalin. Coba lagi."
                       data-trigger-text="0"
                       data-trigger-btn="1"
                     >
-                      <div class="idb-copy-rek__box">
-                        <div class="idb-copy-rek__info">
-                          <div class="idb-copy-rek__label is-logo-right">
-                            <span
-                              class="idb-copy-rek__banklogo"
-                              style="margin-left: auto"
-                              ><img
-                                decoding="async"
-                                src="assets/images/BCA_5770.webp"
-                                alt=""
-                                loading="lazy"
-                            /></span>
-                          </div>
-
-                          <div class="idb-copy-rek__number">
-                            <div class="idb-copy-rek__chipimg">
-                              <img
-                                decoding="async"
-                                src="assets/images/chip-atm-1-2-1-1-1-3-1-1.png"
-                                alt=""
-                                loading="lazy"
-                              />
-                            </div>
-                            <div class="idb-copy-rek__numtext">
-                              <span
-                                class="no-rekening-marker"
-                                data-gift-index="0"
-                                >12345678</span
-                              >
-                            </div>
-                          </div>
-
-                          <div class="idb-copy-rek__name">Ivan</div>
+                      <div class="idb-copy-rek__box kartu-bca">
+                        <div class="kartu-bca__atas">
+                          <span class="kartu-bca__bank">Bank Central Asia</span>
+                          <span class="kartu-bca__logo">BCA</span>
                         </div>
-
-                        <button type="button" class="idb-copy-rek__btn">
-                          <span class="idb-copy-rek__icon idb-is-left"
-                            ><i aria-hidden="true" class="fas fa-copy"></i
-                          ></span>
-                          <span class="idb-copy-rek__btntext">Copy</span>
-                        </button>
-                        <div
-                          class="idb-copy-rek__toast"
-                          aria-live="polite"
-                          aria-atomic="true"
-                        ></div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div
-                  class="elementor-element elementor-element-2afec26b elementor-widget elementor-widget-bisdev_kirim_hadiah"
-                  data-id="2afec26b"
-                  data-element_type="widget"
-                  data-widget_type="bisdev_kirim_hadiah.default"
-                >
-                  <div class="elementor-widget-container">
-                    <div
-                      class="idb-kirim-hadiah idb-kirim-hadiah--auto elementor-invisible"
-                      data-settings='{"_animation":"zoomIn","_animation_delay":20}'
-                    >
-                      <div class="idb-kirim-hadiah__box">
-                        <div class="idb-kirim-hadiah__icon" aria-hidden="true">
-                          <i aria-hidden="true" class="fas fa-gift"></i>
-                        </div>
-
-                        <div class="idb-kirim-hadiah__title">Kirim Hadiah</div>
-
-                        <div class="idb-kirim-hadiah__content">
-                          <div class="idb-kirim-hadiah__line">
-                            <span class="idb-kirim-hadiah__label"
-                              >Nama Penerima</span
-                            >
-                            <span class="idb-kirim-hadiah__sep">:</span>
-                            <span class="idb-kirim-hadiah__value"
-                              >M. Ivan Setiawan</span
-                            >
+                        <span class="kartu-bca__chip" aria-hidden="true"></span>
+                        <div class="kartu-bca__bawah">
+                          <span class="kartu-bca__label">Nomor Rekening</span>
+                          <!-- jarak antar-kelompok angka diatur CSS, bukan spasi,
+                               supaya nomor yang disalin manual tetap utuh -->
+                          <div class="kartu-bca__nomor">
+                            <span>134</span><span>332</span><span>9052</span>
                           </div>
-
-                          <div class="idb-kirim-hadiah__line">
-                            <span class="idb-kirim-hadiah__label">No. HP</span>
-                            <span class="idb-kirim-hadiah__sep">:</span>
-                            <span class="idb-kirim-hadiah__value"
-                              >1234567890</span
-                            >
-                          </div>
-
-                          <div
-                            class="idb-kirim-hadiah__line idb-kirim-hadiah__line--alamat"
-                          >
-                            <span class="idb-kirim-hadiah__label">Alamat</span>
-                            <span class="idb-kirim-hadiah__sep">:</span>
-                            <span class="idb-kirim-hadiah__value"
-                              >Cirebon</span
-                            >
+                          <div class="kartu-bca__nama">
+                            a/n Dinni Nur Fadhillah
                           </div>
                         </div>
                       </div>
+
+                      <button type="button" class="idb-copy-rek__btn">
+                        <span class="idb-copy-rek__icon idb-is-left"
+                          ><i aria-hidden="true" class="fas fa-copy"></i
+                        ></span>
+                        <span class="idb-copy-rek__btntext"
+                          >Salin No. Rekening</span
+                        >
+                      </button>
+                      <div
+                        class="idb-copy-rek__toast"
+                        aria-live="polite"
+                        aria-atomic="true"
+                      ></div>
                     </div>
                   </div>
                 </div>
@@ -2193,6 +2126,5 @@
     <script src="assets/vendor/bisdev/js/timeline.js"></script>
     <script src="assets/vendor/bisdev/js/musik.js"></script>
     <script src="assets/vendor/bisdev/js/copy-rekening.js"></script>
-    <script src="assets/vendor/bisdev/js/kirim-hadiah.js"></script>
   </body>
 </html>

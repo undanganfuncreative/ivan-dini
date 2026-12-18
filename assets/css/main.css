@@ -13,6 +13,7 @@
    8. Foto DSC_1449: latar "Save The Date"
    9. Foto DSC_1449: bingkai di bagian penutup
    10. Foto DSC_1446: Love Story
+   11. Amplop digital: kartu rekening BCA
    ========================================================================== */
 
 /* 1. Dasar
@@ -386,4 +387,164 @@ body.is-cover-closed #sec {
   object-position: var(--fokus-x) var(--fokus-y);
   transform: scale(var(--zoom));
   transform-origin: var(--fokus-x) var(--fokus-y);
+}
+
+/* 11. Amplop digital: kartu rekening BCA
+   --------------------------------------------------------------------------
+   Nomor & nama ada di index.html (cari "kartu-bca"). Bila nomornya diganti,
+   ubah juga data-copy="..." karena itulah yang disalin tombolnya. */
+
+/* lebar bawaan template dipatok 300px sehingga meleset ke kanan di HP kecil;
+   sekarang paling lebar mengikuti ruang yang ada */
+.elementor-27243 .elementor-element.elementor-element-3c9e1449 {
+  max-width: 100%;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.elementor-27243 .elementor-element.elementor-element-74c0c777 {
+  width: 100%;
+}
+
+.elementor-27243
+  .elementor-element.elementor-element-74c0c777
+  .idb-copy-rek {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.elementor-27243
+  .elementor-element.elementor-element-74c0c777
+  .kartu-bca {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 0;
+  width: 100%;
+  max-width: 340px;
+  min-height: 168px;
+  aspect-ratio: 1.586; /* perbandingan ukuran kartu ATM */
+  padding: 16px 20px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 16px;
+  color: #fff;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(255, 255, 255, 0.2) 0 34%, transparent 34.3%),
+    radial-gradient(circle at 112% 12%, rgba(255, 255, 255, 0.1) 0 56%, transparent 56.3%),
+    linear-gradient(135deg, #0a6cbd 0%, #00539f 48%, #003a75 100%);
+  box-shadow: 0 10px 24px rgba(0, 35, 75, 0.35);
+}
+
+.kartu-bca__atas {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.kartu-bca__bank {
+  font-family: "Roboto", sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.3px;
+}
+
+.kartu-bca__logo {
+  font-family: "Roboto", sans-serif;
+  font-size: 28px;
+  font-style: italic;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.5px;
+}
+
+/* chip emas */
+.kartu-bca__chip {
+  width: 38px;
+  height: 28px;
+  border-radius: 6px;
+  background:
+    linear-gradient(#9c7a34, #9c7a34) 50% 50% / 1px 100% no-repeat,
+    linear-gradient(#9c7a34, #9c7a34) 50% 33% / 100% 1px no-repeat,
+    linear-gradient(#9c7a34, #9c7a34) 50% 67% / 100% 1px no-repeat,
+    linear-gradient(135deg, #f5e2ac 0%, #d9b566 55%, #b8934a 100%);
+}
+
+.kartu-bca__bawah {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.kartu-bca__label {
+  font-family: "Roboto", sans-serif;
+  font-size: 12px;
+  line-height: 1.3;
+  opacity: 0.85;
+}
+
+.kartu-bca__nomor {
+  font-family: "Jura", sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 1.5px;
+}
+
+.kartu-bca__nomor span + span {
+  margin-left: 10px;
+}
+
+@media (max-width: 345px) {
+  .kartu-bca__nomor {
+    font-size: 20px;
+  }
+}
+
+.kartu-bca__nama {
+  margin-top: 4px;
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+/* tombol salin: marun seperti judul bagian */
+.elementor-27243
+  .elementor-element.elementor-element-74c0c777
+  .idb-copy-rek__btn {
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 24px;
+  border: 0;
+  border-radius: 22px;
+  color: #fff;
+  background: #7c2527;
+  font-size: 15px;
+}
+
+.elementor-27243
+  .elementor-element.elementor-element-74c0c777
+  .idb-copy-rek__btn:hover,
+.elementor-27243
+  .elementor-element.elementor-element-74c0c777
+  .idb-copy-rek__btn:focus {
+  color: #fff;
+  background: #5e1b1d;
+}
+
+/* tulisan "Nomor tersalin" sudah muncul di tombol; yang ini hanya untuk
+   pembaca layar */
+.elementor-27243
+  .elementor-element.elementor-element-74c0c777
+  .idb-copy-rek__toast {
+  inset: auto;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
 }
