@@ -12,7 +12,7 @@
    7. Zoom foto mempelai pria
    8. Foto DSC_1449: latar "Save The Date"
    9. Foto DSC_1449: bingkai di bagian penutup
-   10. Foto DSC_1480: Love Story
+   10. Foto DSC_1446: Love Story
    ========================================================================== */
 
 /* 1. Dasar
@@ -295,9 +295,10 @@ body.is-cover-closed #sec {
    ========================================================================== */
 
 .elementor-27243 .elementor-element.elementor-element-1ea606fd {
-  --zoom: 1;
+  /* diperbesar dari tepi atas, supaya ujung karpet & lantai di bawahnya terpotong */
+  --zoom: 1.08;
   --fokus-x: 50%;
-  --fokus-y: 40%;
+  --fokus-y: 0%;
 }
 
 .elementor-27243
@@ -332,7 +333,7 @@ body.is-cover-closed #sec {
   transform-origin: var(--fokus-x) var(--fokus-y);
 }
 
-/* 10. Foto DSC_1480 di bagian Love Story
+/* 10. Foto DSC_1446 di bagian Love Story
    Bingkai tetap (selebar layar di HP, tinggi 45% layar); fotonya diatur di dalamnya.
    --zoom     1 = ukuran normal
               di atas 1 = lebih dekat (1.3 = diperbesar 30%)

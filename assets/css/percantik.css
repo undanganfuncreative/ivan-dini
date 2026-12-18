@@ -399,3 +399,10 @@
     bottom: 257px;
   }
 }
+
+/* Alamat Akad & Resepsi: hindari satu kata tersisa sendirian di baris
+   baru (mis. "Kota" / "Cirebon"). */
+.elementor-27243 .elementor-element.elementor-element-6890c9ba,
+.elementor-27243 .elementor-element.elementor-element-52146852 {
+  text-wrap: pretty;
+}
