@@ -1,0 +1,288 @@
+/* ==========================================================================
+   Halaman pengirim undangan (kirim.html), dipakai pengantin lewat HP.
+   Tidak memengaruhi tampilan undangan.
+   ========================================================================== */
+
+:root {
+  --marun: #7c2527;
+  --marun-gelap: #5e1b1d;
+  --krem: #fff0e5;
+  --emas: #ceb172;
+  --teks: #3b2424;
+  --teks-lembut: #755555;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  background: var(--krem);
+  color: var(--teks);
+  font: 16px/1.5 "Roboto", system-ui, sans-serif;
+}
+
+h1,
+h2,
+summary {
+  font-family: "Vidaloka", serif;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+/* Kepala: tetap terlihat supaya kemajuan pengiriman selalu tampak */
+
+.kepala {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 14px 16px;
+  background: var(--marun);
+  color: #fff;
+  text-align: center;
+}
+
+.kepala h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.kepala p {
+  margin: 2px 0 8px;
+  font-size: 14px;
+}
+
+progress {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  height: 6px;
+  margin: 0 auto;
+  overflow: hidden;
+  border: 0;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.25);
+  appearance: none;
+}
+
+progress::-webkit-progress-bar {
+  background: transparent;
+}
+
+progress::-webkit-progress-value {
+  background: var(--emas);
+}
+
+progress::-moz-progress-bar {
+  background: var(--emas);
+}
+
+/* Langkah */
+
+main {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 0 16px 48px;
+}
+
+.langkah {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--emas);
+}
+
+.langkah:last-child {
+  border-bottom: 0;
+}
+
+.langkah h2,
+.langkah summary {
+  margin: 0;
+  color: var(--marun);
+  font-size: 20px;
+}
+
+.langkah summary {
+  padding: 6px 0;
+  cursor: pointer;
+}
+
+.langkah label {
+  display: block;
+  margin: 8px 0;
+}
+
+.catatan {
+  margin: 8px 0;
+  color: var(--teks-lembut);
+  font-size: 14px;
+}
+
+textarea {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--emas);
+  border-radius: 10px;
+  background: #fff;
+  color: inherit;
+  font: inherit; /* 16px: iPhone tidak memperbesar layar saat mengetik */
+  resize: vertical;
+}
+
+.masalah {
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+  overflow-wrap: anywhere;
+}
+
+.masalah li,
+.peringatan {
+  margin: 8px 0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #fbdcd6;
+  color: var(--marun-gelap);
+  font-size: 14px;
+}
+
+/* Tombol */
+
+.tombol {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1px solid var(--marun);
+  border-radius: 22px;
+  background: var(--marun);
+  color: #fff;
+  font: 500 15px/1 "Roboto", system-ui, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.tombol:hover {
+  background: var(--marun-gelap);
+}
+
+.tombol--garis {
+  background: transparent;
+  color: var(--marun);
+}
+
+.tombol--garis:hover {
+  background: rgba(124, 37, 39, 0.08);
+}
+
+.tombol--teks {
+  padding: 0 8px;
+  border-color: transparent;
+  background: transparent;
+  color: var(--teks-lembut);
+  font-weight: 400;
+  text-decoration: underline;
+}
+
+.tombol--teks:hover {
+  background: transparent;
+  color: var(--marun);
+}
+
+#pesan-awal {
+  margin-top: 12px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--emas);
+  outline-offset: 2px;
+}
+
+/* Saringan Belum / Sudah / Semua */
+
+.saringan {
+  display: flex;
+  margin: 12px 0 4px;
+  overflow: hidden;
+  border: 1px solid var(--marun);
+  border-radius: 22px;
+}
+
+.saringan button {
+  flex: 1;
+  min-height: 44px;
+  padding: 0 4px;
+  border: 0;
+  background: transparent;
+  color: var(--marun);
+  font: 500 14px/1 "Roboto", system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.saringan button[aria-pressed="true"] {
+  background: var(--marun);
+  color: #fff;
+}
+
+.saringan button:focus-visible {
+  outline-offset: -4px;
+}
+
+/* Daftar tamu */
+
+.tamu {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tamu li {
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(124, 37, 39, 0.15);
+}
+
+.tamu li:last-child {
+  border-bottom: 0;
+}
+
+.tamu__info {
+  display: flex;
+  flex-direction: column;
+  overflow-wrap: anywhere;
+}
+
+.tamu__info span {
+  color: var(--teks-lembut);
+  font-size: 14px;
+}
+
+.tamu__info .tamu__status {
+  color: #2f6b3c;
+  font-weight: 500;
+}
+
+.tamu__aksi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.is-terkirim .tombol:not(.tombol--garis, .tombol--teks) {
+  background: transparent;
+  color: var(--marun);
+}
+
+.kosong {
+  margin: 16px 0;
+  color: var(--teks-lembut);
+  text-align: center;
+}

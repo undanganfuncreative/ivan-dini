@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="theme-color" content="#7c2527" />
+
+    <title>Kirim Undangan Ivan &amp; Dinni</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;family=Vidaloka&amp;display=swap"
+    />
+    <link rel="stylesheet" href="assets/css/kirim.css" />
+  </head>
+
+  <!-- Halaman bantu untuk pengantin, bukan untuk tamu. Daftar tamu hanya
+       tersimpan di HP/komputer yang dipakai, tidak pernah dikirim ke mana pun. -->
+  <body>
+    <header class="kepala">
+      <h1>Kirim Undangan</h1>
+      <p id="ringkasan" aria-live="polite">Belum ada tamu di daftar.</p>
+      <progress id="kemajuan" value="0" max="1" aria-label="Kemajuan pengiriman"></progress>
+    </header>
+
+    <main>
+      <p class="peringatan" id="peringatan-simpan" hidden>
+        Browser ini tidak bisa menyimpan daftar. Buka halaman ini di Chrome atau
+        Safari biasa, bukan mode penyamaran.
+      </p>
+
+      <details class="langkah" id="langkah-daftar" open>
+        <summary>1. Daftar tamu</summary>
+        <label for="daftar">
+          Satu tamu per baris: nama, lalu nomor WhatsApp. Tanpa nomor juga
+          boleh, nanti kontaknya dipilih di WhatsApp.
+        </label>
+        <textarea
+          id="daftar"
+          rows="8"
+          spellcheck="false"
+          autocapitalize="words"
+          placeholder="Bapak Andi &amp; Keluarga, 0812 3456 7890&#10;Ibu Sari, 0857 1234 5678&#10;Kak Rina"
+        ></textarea>
+        <ul class="masalah" id="masalah" aria-live="polite"></ul>
+        <p class="catatan">
+          Daftar tersimpan otomatis, hanya di perangkat ini. Simpan juga
+          salinannya di catatan Anda.
+        </p>
+      </details>
+
+      <details class="langkah" id="langkah-pesan">
+        <summary>2. Isi pesan</summary>
+        <label for="pesan">
+          Tulisan {nama} dan {link} diganti otomatis untuk tiap tamu. Teks di
+          antara tanda bintang akan tebal di WhatsApp.
+        </label>
+        <textarea id="pesan" rows="18"></textarea>
+        <p class="peringatan" id="peringatan-pesan" hidden></p>
+        <button type="button" class="tombol tombol--garis" id="pesan-awal">
+          Kembalikan pesan awal
+        </button>
+      </details>
+
+      <section class="langkah langkah--kirim">
+        <h2>3. Kirim</h2>
+        <p class="catatan">
+          Cicil 20–30 tamu sekali kirim, lalu beri jeda, supaya tidak dianggap
+          spam oleh WhatsApp.
+        </p>
+        <div class="saringan" role="group" aria-label="Tampilkan tamu">
+          <button type="button" data-saring="belum" aria-pressed="true"></button>
+          <button type="button" data-saring="sudah" aria-pressed="false"></button>
+          <button type="button" data-saring="semua" aria-pressed="false"></button>
+        </div>
+        <ul class="tamu" id="tamu"></ul>
+        <p class="kosong" id="kosong"></p>
+      </section>
+
+      <section class="langkah langkah--kirim">
+        <h2>Untuk grup</h2>
+        <p class="catatan">
+          Pesan yang sama tanpa nama khusus, untuk dibagikan ke grup keluarga
+          atau kantor.
+        </p>
+        <button type="button" class="tombol tombol--garis" id="salin-grup">
+          Salin pesan grup
+        </button>
+      </section>
+    </main>
+
+    <script src="assets/js/kirim.js"></script>
+  </body>
+</html>

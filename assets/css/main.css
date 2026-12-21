@@ -114,6 +114,13 @@ body.is-cover-closed #sec {
   visibility: hidden;
 }
 
+/* nama tamu dari link: nama panjang dibagi rata dan tidak menyentuh bunga */
+#nama-tamu {
+  padding: 0 28px;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
 /* 3. Panel kiri khusus desktop
    Kolom undangan selebar 500px di kanan, sisanya diisi panel ini.
    ========================================================================== */

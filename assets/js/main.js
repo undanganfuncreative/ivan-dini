@@ -5,7 +5,8 @@
  * 2. Cover: halaman terkunci sampai tombol "Buka Undangan" ditekan
  * 3. Musik latar: jeda saat tab ditinggalkan, lanjut saat kembali
  * 4. Amplop digital: tampil/sembunyikan detail rekening
- * 5. Video pembuka: diputar setelah cover dibuka (lihat bagian "Mulai")
+ * 5. Nama tamu di cover, diambil dari link (?to=Bapak+Andi)
+ * 6. Video pembuka: diputar setelah cover dibuka (lihat bagian "Mulai")
  */
 (function () {
   "use strict";
@@ -126,6 +127,20 @@
     });
   }
 
+  /* 5. Nama tamu
+     Link dengan nama dibuat lewat kirim.html. Tanpa nama, tulisan
+     "Tamu Undangan" di index.html tetap dipakai. */
+
+  function showGuestName() {
+    var target = document.getElementById("nama-tamu");
+    var name = (new URLSearchParams(window.location.search).get("to") || "")
+      .replace(/\s+/g, " ")
+      .trim()
+      .slice(0, 100);
+
+    if (target && name) target.textContent = name;
+  }
+
   /* Mulai */
 
   document.addEventListener("DOMContentLoaded", function () {
@@ -134,6 +149,7 @@
       ".slideAwal .elementor-background-video-container video",
     );
 
+    showGuestName();
     lockPage();
     bindGiftToggle();
 
