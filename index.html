@@ -67,7 +67,7 @@
 
     <!-- Desain halaman ini -->
     <link rel="stylesheet" href="assets/css/page.css" />
-    <link rel="stylesheet" href="assets/css/main.css" />
+    <link rel="stylesheet" href="assets/css/main.css?v=2" />
     <!-- Percantik: ornamen kawung, transisi, dll. Hapus baris ini untuk kembali ke tampilan sebelumnya -->
     <link rel="stylesheet" href="assets/css/percantik.css" />
   </head>
@@ -1816,26 +1816,76 @@
                       data-trigger-text="0"
                       data-trigger-btn="1"
                     >
-                      <div class="idb-copy-rek__box kartu-bca">
-                        <div class="kartu-bca__atas">
-                          <span class="kartu-bca__bank">Bank Central Asia</span>
-                          <span class="kartu-bca__logo">BCA</span>
+                      <div class="idb-copy-rek__box kartu-rek kartu-rek--bca">
+                        <div class="kartu-rek__atas">
+                          <span class="kartu-rek__bank">Bank Central Asia</span>
+                          <span class="kartu-rek__logo">BCA</span>
                         </div>
-                        <span class="kartu-bca__chip" aria-hidden="true"></span>
-                        <div class="kartu-bca__bawah">
-                          <span class="kartu-bca__label">Nomor Rekening</span>
+                        <span class="kartu-rek__chip" aria-hidden="true"></span>
+                        <div class="kartu-rek__bawah">
+                          <span class="kartu-rek__label">Nomor Rekening</span>
                           <!-- jarak antar-kelompok angka diatur CSS, bukan spasi,
                                supaya nomor yang disalin manual tetap utuh -->
-                          <div class="kartu-bca__nomor">
+                          <div class="kartu-rek__nomor">
                             <span>134</span><span>332</span><span>9052</span>
                           </div>
-                          <div class="kartu-bca__nama">
+                          <div class="kartu-rek__nama">
                             a/n Dinni Nur Fadhillah
                           </div>
                         </div>
                       </div>
 
-                      <button type="button" class="idb-copy-rek__btn">
+                      <button
+                        type="button"
+                        class="idb-copy-rek__btn"
+                        aria-label="Salin nomor rekening BCA"
+                      >
+                        <span class="idb-copy-rek__icon idb-is-left"
+                          ><i aria-hidden="true" class="fas fa-copy"></i
+                        ></span>
+                        <span class="idb-copy-rek__btntext"
+                          >Salin No. Rekening</span
+                        >
+                      </button>
+                      <div
+                        class="idb-copy-rek__toast"
+                        aria-live="polite"
+                        aria-atomic="true"
+                      ></div>
+                    </div>
+
+                    <div
+                      class="idb-copy-rek idb-copy-rek--auto elementor-invisible"
+                      id="idb-copy-rek-74c0c777-1"
+                      data-settings='{"_animation":"zoomIn","_animation_delay":20}'
+                      data-copy="1340034769314"
+                      data-success="Nomor tersalin"
+                      data-fail="Gagal menyalin. Coba lagi."
+                      data-trigger-text="0"
+                      data-trigger-btn="1"
+                    >
+                      <div class="idb-copy-rek__box kartu-rek kartu-rek--mandiri">
+                        <div class="kartu-rek__atas">
+                          <span class="kartu-rek__bank">Bank Mandiri</span>
+                          <span class="kartu-rek__logo">mandiri</span>
+                        </div>
+                        <span class="kartu-rek__chip" aria-hidden="true"></span>
+                        <div class="kartu-rek__bawah">
+                          <span class="kartu-rek__label">Nomor Rekening</span>
+                          <div class="kartu-rek__nomor">
+                            <span>1340</span><span>0347</span><span>69314</span>
+                          </div>
+                          <div class="kartu-rek__nama">
+                            a/n Muhammad Ivan Setiawan
+                          </div>
+                        </div>
+                      </div>
+
+                      <button
+                        type="button"
+                        class="idb-copy-rek__btn"
+                        aria-label="Salin nomor rekening Mandiri"
+                      >
                         <span class="idb-copy-rek__icon idb-is-left"
                           ><i aria-hidden="true" class="fas fa-copy"></i
                         ></span>
